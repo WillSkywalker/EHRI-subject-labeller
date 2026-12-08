@@ -1,0 +1,18 @@
+[project]
+name = "ehri-ner"
+version = "0.1.0"
+description = "Streamlit dashboard for reviewing EHRI-CATE subject label suggestions on EHRI Knowledge Graph records"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "pandas>=2.2",
+    "pyyaml>=6.0",
+    "rdflib>=7.0",
+    "requests>=2.32",
+    "sparqlwrapper>=2.0",
+    "streamlit>=1.51",
+]
+
+[tool.uv]
+# A set of scripts, not an installable package.
+package = false

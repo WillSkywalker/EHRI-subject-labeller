@@ -1,8 +1,18 @@
-# Configuration for EHRI-NER Dashboard
+# Configuration for the EHRI-CATE Subject Labeller dashboard
 
-# Name of the LLM model to use (e.g., gpt-4o, gpt-4o-mini, ollama/llama2)
-llm_name: "gpt-5-nano"
+# Base URL of the EHRI-CATE web API (https://github.com/WillSkywalker/EHRI-CATE).
+# Run it locally with `uv run python main.py`, or point at a deployed instance.
+cate_api_url: "http://127.0.0.1:8000"
 
-# API Key for the LLM provider (e.g., OpenAI API Key)
-# Leave empty if not required or if using environment variables
-api_key: ""
+# Basic-auth credentials, if the CATE deployment sits behind Apache basic auth.
+# Leave empty for a local dev server.
+cate_username: ""
+cate_password: ""
+
+# How many records to send to CATE in parallel.
+max_workers: 4
+
+# Note: no LLM API key is needed here; the LLM4SSH key lives on the CATE server.
+
+# Optional: where to load the EHRI Terms vocabulary (Turtle) used to modify suggestions.
+# vocab_url: "https://portal.ehri-project.eu/vocabularies/ehri_terms/export?format=TTL"
