@@ -1,4 +1,4 @@
-# EHRI-NER: EHRI-CATE Subject Labeller
+# EHRI Subject Labeller
 
 This Streamlit application sends descriptions to the [EHRI-CATE](https://github.com/WillSkywalker/EHRI-CATE) web API, which uses an LLM to suggest subject labels from the [EHRI Terms](https://portal.ehri-project.eu/vocabularies/ehri_terms) vocabulary, for review by a cataloguer. By default you paste your own text. Alternatively, you can fetch archival descriptions from the EHRI (European Holocaust Research Infrastructure) Knowledge Graph, where suggestions are shown next to the terms already assigned.
 
